@@ -26,3 +26,6 @@ cmake-build-*/
 
 # Local runtime data
 /data/*.txt
+
+# Visual Studio CMake output
+/out/

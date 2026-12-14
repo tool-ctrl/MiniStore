@@ -1,9 +1,0 @@
-# ninja log v7
-9	421	8186789787494143	CMakeFiles/MiniStore.dir/Product.cpp.obj	ea94d09765238291
-20	509	8186789787605415	CMakeFiles/MiniStore.dir/Order.cpp.obj	1a2850ccbdd5896
-16	801	8186789787573947	CMakeFiles/MiniStore.dir/ProductStorage.cpp.obj	6bdc3c4eaa75aa37
-29	840	8186789787705535	CMakeFiles/MiniStore.dir/OrderStorage.cpp.obj	a69384ca384215c4
-13	876	8186789787529789	CMakeFiles/MiniStore.dir/ProductManager.cpp.obj	5a9783ecf09b3f37
-25	963	8186789787651476	CMakeFiles/MiniStore.dir/OrderManager.cpp.obj	4005a4e556e81a57
-4	1082	8186789787454044	CMakeFiles/MiniStore.dir/main.cpp.obj	b08cdfd397f52e18
-1083	1835	8186789798229121	MiniStore.exe	34b6080a733638b0

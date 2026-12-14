@@ -1,3 +1,0 @@
-E:/VisualStudio/Cpproject/MiniStore/out/build/x64-debug/CMakeFiles/MiniStore.dir
-E:/VisualStudio/Cpproject/MiniStore/out/build/x64-debug/CMakeFiles/edit_cache.dir
-E:/VisualStudio/Cpproject/MiniStore/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
