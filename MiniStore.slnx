@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/解决方案项/" />
+  <Project Path="MiniStore.vcxproj" Id="fa7ec44d-7133-46f5-876e-54b8bebc8b34" />
+</Solution>
