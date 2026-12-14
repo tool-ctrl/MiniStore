@@ -40,6 +40,7 @@ const Product* ProductManager::findProduct(int id) const {
 }
 
 // 展示所有商品
+// Display all products in the store
 void ProductManager::showAllProducts() const {
     if (products_.empty()) {
         std::cout << "No products available!" << std::endl;
