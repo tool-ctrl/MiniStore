@@ -1,8 +1,11 @@
 #pragma once
 
-#include <unordered_map>
-#include "Product.h"
+#include <cstddef>
 #include <optional>
+#include <unordered_map>
+#include <vector>
+
+#include "Product.h"
 
 class ProductManager {
 public:

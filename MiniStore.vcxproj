@@ -148,6 +148,8 @@
     <ClCompile Include="Product.cpp" />
     <ClCompile Include="ProductManager.cpp" />
     <ClCompile Include="ProductStorage.cpp" />
+    <ClCompile Include="tests\BasicTests.cpp" />
+    <ClCompile Include="tests\ProductTests.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Order.h" />
@@ -159,6 +161,9 @@
   </ItemGroup>
   <ItemGroup>
     <Text Include="CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
